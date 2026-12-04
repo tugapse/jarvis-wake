@@ -40,7 +40,7 @@ Record new decisions there.
 ## Status
 
 - 2026-12-04: W0–W3 + docs done in one go (the user asked to go to the end and test at the end).
-  Not a git repo yet: ask the user before the first commit.
+  Git: master + develop (git-flow), initial commit 2026-12-04. No GitHub remote yet; the user creates tugapse/jarvis-wake and pushes.
 - `src/jarvis_wake/`: `config.py` (defaults), `models.py` (download on first use; models are
   CC BY-NC-SA, never in the wheel), `detector.py` (`WakeDetector`: our own ONNX pipeline
   melspectrogram → embedding → wake model; scores match openWakeWord within 3e-4), `vad.py`
