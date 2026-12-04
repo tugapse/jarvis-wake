@@ -40,7 +40,7 @@ Record new decisions there.
 ## Status
 
 - 2026-12-04: W0–W3 + docs done in one go (the user asked to go to the end and test at the end).
-  Not a git repo yet: ask the user before the first commit.
+  Git: master + develop (git-flow), initial commit 2026-12-04. No GitHub remote yet; the user creates tugapse/jarvis-wake and pushes.
 - `src/jarvis_wake/`: `config.py` (defaults), `models.py` (download on first use; models are
   CC BY-NC-SA, never in the wheel), `detector.py` (`WakeDetector`: our own ONNX pipeline
   melspectrogram → embedding → wake model; scores match openWakeWord within 3e-4), `vad.py`
@@ -59,7 +59,7 @@ Record new decisions there.
   (`src/ai/cli/voice.py`, `src/ai/modules/voice/voice_input.py`), engine `voice_input` in
   `scripts/install_engines.py`, config keys VOICE_INPUT_* / WAKE_*.
 - Publishing: `.github/workflows/publish_to_pypi_pages.yml` (copied from jarvis-stt; every push to
-  master; needs the `GH_PAT_INDEX_REPO` secret and a GitHub repo tugapse/jarvis-wake).
+  master; needs the `PYTHON_INDEX` secret, set on tugapse/jarvis-wake).
 
 ## Run
 

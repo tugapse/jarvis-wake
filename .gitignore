@@ -9,3 +9,4 @@ clips/
 !tests/data/*.wav
 wake-test*.log
 .pytest_cache/
+CLAUDE.md
