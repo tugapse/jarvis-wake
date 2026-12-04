@@ -59,7 +59,7 @@ Record new decisions there.
   (`src/ai/cli/voice.py`, `src/ai/modules/voice/voice_input.py`), engine `voice_input` in
   `scripts/install_engines.py`, config keys VOICE_INPUT_* / WAKE_*.
 - Publishing: `.github/workflows/publish_to_pypi_pages.yml` (copied from jarvis-stt; every push to
-  master; needs the `GH_PAT_INDEX_REPO` secret and a GitHub repo tugapse/jarvis-wake).
+  master; needs the `PYTHON_INDEX` secret, set on tugapse/jarvis-wake).
 
 ## Run
 
