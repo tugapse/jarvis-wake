@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jarvis-wake"
+version = "0.1.0"
+authors = [
+  { name="Fabio Almeida", email="tugapse@gmail.com" },
+]
+description = "Local \"hey jarvis\" wake word for Jarvis: openWakeWord models on the CPU, what you say next transcribed by jarvis-stt."
+readme = "README.md"
+requires-python = ">=3.10"
+
+# Not the `openwakeword` package: on Linux it requires tflite-runtime, which has no wheels for
+# Python >= 3.12. jarvis_wake.detector runs openWakeWord's ONNX models itself.
+dependencies = [
+    "onnxruntime>=1.16",
+    "sounddevice>=0.5",
+    "numpy",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "build"]
+
+[project.scripts]
+jarvis-wake = "jarvis_wake.cli:main"
+
+[project.urls]
+"Homepage" = "https://github.com/tugapse/jarvis-wake"
+"Bug Tracker" = "https://github.com/tugapse/jarvis-wake/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
