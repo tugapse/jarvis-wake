@@ -20,6 +20,13 @@ pipx install --pip-args="--extra-index-url https://tugapse.github.io/python-inde
 jarvis-stt service install     # Linux; elsewhere run `jarvis-stt serve`
 ```
 
+Or from a checkout, with the scripts (a `.venv` in the folder):
+
+```bash
+./build.sh            # --dev, --clean; --help
+./run.sh test         # run.sh = jarvis-wake with the same arguments, also through a symlink
+```
+
 On Linux, sounddevice needs PortAudio (`libportaudio2` on Debian/Ubuntu, `portaudio` on Arch).
 
 ## Use
