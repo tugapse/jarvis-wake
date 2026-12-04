@@ -42,7 +42,7 @@ jobs:
         with:
           repository: tugapse/python-index
           path: my-python-index-repo # Local path to clone the index repo
-          token: ${{ secrets.PYTHON_INDEX }}
+          token: ${{ secrets.GH_PAT_INDEX_REPO }}
 
       - name: Copy dists and Update PyPI Index HTML Files
         run: |
